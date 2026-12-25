@@ -1,21 +1,21 @@
 {
-    "version": "2.1.1",
+    "version": "2.1.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_windows_amd64.zip",
+            "url": "https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_windows_amd64.zip",
             "bin": [
                 "keepalivew.exe",
                 "keepalive.exe"
             ],
-            "hash": "a6c8d406ec996a590a5939d2a8e2753b823d43a60a0199838adaa38362ef6183"
+            "hash": "8ebaa4e8eea0519b0a9d6720002d56ee680d141cb3725678dc2853ed30d461d5"
         },
         "arm64": {
-            "url": "https://github.com/stigoleg/keep-alive/releases/download/v2.1.1/keepalive_2.1.1_windows_arm64.zip",
+            "url": "https://github.com/stigoleg/keep-alive/releases/download/v2.1.2/keepalive_2.1.2_windows_arm64.zip",
             "bin": [
-                "keepalive.exe",
-                "keepalivew.exe"
+                "keepalivew.exe",
+                "keepalive.exe"
             ],
-            "hash": "d1db15c9ba14b132da1680bae3c54e2b0b95ac7906d2645b0b7664ab8a9909ef"
+            "hash": "1a3dd9784a6e41ba43c83542f41b098dc35f1b6dc4fad94beb318896b4a478d2"
         }
     },
     "homepage": "https://github.com/stigoleg/keep-alive",
